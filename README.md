@@ -4,6 +4,9 @@ Tracks every SIP (Systematic Investment Plan) scheme in Nepal. SIPs in Nepal run
 through open-ended mutual funds, so the API covers all open-ended schemes, with
 data fetched live from [ShareSansar](https://www.sharesansar.com/mutual-fund-navs).
 
+**Live:** https://nepal-sip-api.onrender.com ([docs](https://nepal-sip-api.onrender.com/docs)) —
+hosted on a free instance, so the first request after an idle spell can take up to a minute.
+
 > Unofficial project, not affiliated with ShareSansar, SEBON, NEPSE or any fund
 > manager. Figures are provided as-is and are not investment advice.
 
