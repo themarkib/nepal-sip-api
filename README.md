@@ -9,8 +9,9 @@ data fetched live from [ShareSansar](https://www.sharesansar.com/mutual-fund-nav
 
 ## Deploy
 
-`render.yaml` describes a free [Render](https://render.com) web service: in the
-Render dashboard choose **New > Blueprint** and pick this repository. Free
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/themarkib/nepal-sip-api)
+
+`render.yaml` describes a free [Render](https://render.com) web service. Free
 instances sleep when idle, so the first request after a pause takes a while.
 
 ## Run
